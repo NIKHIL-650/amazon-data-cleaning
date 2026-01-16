@@ -1,0 +1,13 @@
+Insight 1: High Ratings ≠ High Review Volume
+- Some categories like Toys & Games and Office Products have high average ratings but moderate review counts, suggesting strong customer satisfaction but possibly lower sales or engagement.
+📌 Insight 2: Electronics Dominate in Review Volume
+- Electronics and Computers have the highest total number of reviews, indicating they are high-traffic categories, likely with frequent purchases and active customer feedback.
+📌 Insight 3: Automotive Accessories Lag in Ratings
+- Automotive Accessories show a lower average rating, which could signal quality issues, unmet expectations, or poor product-market fit in that category.
+📌 Insight 4: Home & Kitchen Is Balanced
+- The Home & Kitchen category maintains a decent average rating and high review count, suggesting it’s both popular and well-received — a healthy product segment.
+📌 Insight 5: Niche Categories Show Strong Loyalty
+- Categories like Office Products may have fewer reviews but high ratings, hinting at loyal niche users who are highly satisfied and possibly repeat buyers.
+
+If you’re preparing for SQL or backend interviews, you could practice writing queries to extract similar insights — like GROUP BY category, AVG(rating), and SUM(review_count) — and then visualize them using Python libraries like Matplotlib or Seaborn.
+Want help writing those queries or visualizing this in Python?
